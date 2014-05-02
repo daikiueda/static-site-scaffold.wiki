@@ -25,6 +25,16 @@ $ grunt htmllint
 
 サイトマップ（Excelファイル）の内容にあわせて、htmlファイル中の情報を更新します。
 
+ * &lt;title&gt;
+ * &lt;meta name="description" content=""&gt;
+ * &lt;meta name="keywords" content=""&gt;
+ * OGP
+   * &lt;meta property="og:url" content=""&gt;
+   * &lt;meta property="og:title" content=""&gt;
+   * &lt;meta property="og:description" content=""&gt;
+   * &lt;meta property="og:image" content=""&gt;
+ * &lt;link rel="canonical" href=""&gt;
+
 ```Bash
 $ grunt meta_excel
 
@@ -33,3 +43,14 @@ $ grunt meta_excel
 $ grunt meta_excel::generate
 ```
 > https://www.npmjs.org/package/grunt-meta-excel
+
+## ナビゲーションの一括更新（オプション）
+
+サイトマップ（Excelファイル）の内容にあわせて、htmlファイル中のナビゲーションを更新します。
+
+ * トピックパス（パン屑ナビゲーション）
+ * ローカルナビゲーション
+
+```Bash
+$ grunt update_nav_excel
+```
