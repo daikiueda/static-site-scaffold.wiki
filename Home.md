@@ -2,13 +2,28 @@
 
 ## HTML
 
+* DreamWeaverテンプレート
+* 構文チェック
+* &lt;title&gt;, description, keyword, OGPの一括更新（オプション）
+* ナビゲーションの一括更新（オプション）
+
 [[詳細はこちら|HTML]]
 
 ## CSS
 
+* Sass/Compass（*.scss）のコンパイル
+* アイコン用Webfontの生成
+* スタイルガイドの生成
+
 [[詳細はこちら|CSS]]
 
 ## JavaScript
+
+* ソースコードの結合・圧縮
+* 名前空間の定義
+* テスト
+  * カバレッジのレポート
+* JSDocの生成
 
 [[詳細はこちら|JavaScript]]
 
