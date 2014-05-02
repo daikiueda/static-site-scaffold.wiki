@@ -13,8 +13,9 @@
 
 ## 構文チェック
 
-HTML5対応の構文チェックサービス「[validator.nu](http://validator.nu/)」と同等のチェックを、
-htdocs以下のすべてのhtmlファイルを対象に実行します。
+htdocs以下のすべてのhtmlファイルを対象、構文チェックを実行します。
+
+構文チェックは、HTML5対応のサービス「[validator.nu](http://validator.nu/)」と同等です。
 
 ```Bash
 $ grunt htmllint
