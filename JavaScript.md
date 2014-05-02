@@ -45,10 +45,20 @@ $ grunt test
 > https://www.npmjs.org/package/grunt-karma ( http://karma-runner.github.io/ )  
 http://phantomjs.org/
 
+* ### クロスブラウザ・テスト (experimental:skull:)
+  ```Bash
+  $ grunt test::browsers
+  ```
+  
 * ### mocha + chai
   テストコードの記述には、mocha+chaiを用意しています。
   
   > http://visionmedia.github.io/mocha/ + http://chaijs.com/
+
+* ### browserify
+  テストコードの記述に、npmモジュールを使用（require）することができます。  
+  ※npmモジュールを使用する場合は、jsファイルの名前の末尾を`.browserify.js`にしてください。
+  > https://www.npmjs.org/package/grunt-browserify ( http://browserify.org/ )  
 
 ### カバレッジのレポート
 ヘッドレステストの実行後、テスト結果と一緒にカバレッジのサマリーをレポートします。  
