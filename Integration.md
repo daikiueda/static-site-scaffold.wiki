@@ -16,6 +16,30 @@ $ grunt server
 > https://www.npmjs.org/package/grunt-contrib-watch  
 https://www.npmjs.org/package/grunt-contrib-connect
 
+## スクリーンショットの一括出力
+htdocs以下のすべてのhtmlファイルを対象に、スクリーンショットを取得しpngファイルとして出力します。
+```Bash
+$ grunt screen_shot
+```
+> https://www.npmjs.org/package/webshot
+
+* ### レスポンシブWebデザイン対応
+  オプションとしてウィンドウの横幅の数値を複数指定することで、
+  任意の横幅ごとのスクリーンショットを同時に出力することができます。
+  
+  ```JavaScript
+  grunt.initConfig( {
+      // 該当箇所以外は省略
+      dump_pages: {
+          main: {
+              options: {
+                  widths: [ 640, 1024 ]
+              }
+          }
+      }
+  } );
+  ```
+
 ## タスク・メニュー
 対話的なメニューから、実行したい処理（タスク）を選択できます。
 ```Bash
