@@ -13,7 +13,7 @@
 
 ## 構文チェック
 
-htdocs以下のすべてのhtmlファイルを対象、構文チェックを実行します。
+htdocs以下のすべてのhtmlファイルを対象に、構文チェックを実行します。
 
 構文チェックは、HTML5対応のサービス「[validator.nu](http://validator.nu/)」と同等です。
 
