@@ -35,7 +35,7 @@
 
 ### Windowsの場合、さらに以下が必要です。
 
-* __[Python v2.7.x](http://www.python.jp/download/)__
+* __[Python v2.7.x](https://www.python.org/download/)__
 * __[Microsoft Visual Studio Express 2013](http://www.microsoft.com/ja-jp/download/details.aspx?id=40787)__ （または同等のコンパイル環境）
 
 > https://github.com/TooTallNate/node-gyp#installation
