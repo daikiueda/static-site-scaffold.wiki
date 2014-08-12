@@ -22,7 +22,7 @@ $ grunt htmllint
 ```
 > https://www.npmjs.org/package/grunt-html ( https://validator.github.io/ )
 
-## &lt;title&gt;, description, keyword, OGPの一括更新（オプション[*](#excel)）
+## &lt;title&gt;, description, keyword, OGPの一括更新（オプション）
 
 サイトマップ（Excelファイル）の内容にあわせて、htmlファイル中の情報を更新します。
 
@@ -45,7 +45,7 @@ $ grunt meta_excel::generate
 ```
 > https://www.npmjs.org/package/grunt-meta-excel
 
-## ナビゲーションの一括更新（オプション[*](#excel)）
+## ナビゲーションの一括更新（オプション）
 
 サイトマップ（Excelファイル）の内容にあわせて、htmlファイル中のナビゲーションを更新します。
 
@@ -54,12 +54,4 @@ $ grunt meta_excel::generate
 
 ```Bash
 $ grunt update_nav_excel
-```
-
---------
-
-## <a name="excel"></a>オプション：Excel連携機能
-`grunt-meta-excel`モジュールをインストールします。
-```Bash
-$ npm install excel-meta-excel
 ```
