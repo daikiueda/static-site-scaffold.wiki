@@ -34,7 +34,7 @@
     ```
 
 * __Java runtime__
-  * OS X 10.10 Yosemiteには__[Java for OS X 2014-001](http://support.apple.com/kb/DL1572)__（が適用できるAppleが提供しているJava6仕様のJVM）。
+  * OS X 10.10 Yosemiteには__[Java for OS X 2014-001](http://support.apple.com/kb/DL1572)__が適用できる。（Appleが提供しているJava6仕様のJVM）
  
 ### Windowsの場合、さらに以下が必要です。
 
