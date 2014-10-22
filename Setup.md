@@ -33,6 +33,9 @@
     $ (sudo) npm install bower -g
     ```
 
+* __Java runtime__
+  * OS X 10.10 Yosemiteには__[Java for OS X 2014-001](http://support.apple.com/kb/DL1572)__（が適用できるAppleが提供しているJava6仕様のJVM）。
+ 
 ### Windowsの場合、さらに以下が必要です。
 
 * __[Python v2.7.x](https://www.python.org/download/)__
