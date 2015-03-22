@@ -32,14 +32,14 @@ $.namespace.js（の処理を含むjsファイル）を読み込む&lt;script&gt
 ```
 
 ## ソースコードの結合・圧縮
-```Bash
+```Shell
 $ grunt js
 ```
 > https://www.npmjs.org/package/grunt-contrib-uglify
 
 ## テスト
 Karma+PhantomJSによるヘッドレステストを実行します。
-```Bash
+```Shell
 $ grunt test
 ```
 > https://www.npmjs.org/package/grunt-karma ( http://karma-runner.github.io/ )  
@@ -49,10 +49,10 @@ http://phantomjs.org/
   ```Bash
   $ grunt test::browsers
   ```
-  
+
 * ### mocha + chai
   テストコードの記述には、mocha+chaiを用意しています。
-  
+
   > http://visionmedia.github.io/mocha/ + http://chaijs.com/
 
 * ### browserify
@@ -69,7 +69,7 @@ http://phantomjs.org/
 ソースコードのコメントに記述されたJSDoc形式の情報をもとに、ドキュメントを生成します。
 
 ドキュメントは、`assets/doc/js/`に出力されます。
-```Bash
+```Shell
 $ grunt jsdoc
 ```
 > https://www.npmjs.org/package/grunt-jsdoc ( http://usejsdoc.org )

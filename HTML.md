@@ -1,26 +1,35 @@
 # HTML
 
-## DreamWeaverテンプレート
-
-* `analytics.dwt`  
-  Google Analyticsの計測タグなど、ページデザインに関わらない要素を一元管理します。
-
-  * `base.dwt`  
-    ヘッダーやフッター、グローバルナビゲーションなど、サイトデザインの共通要素を一元管理します。
-
-    * `contents_page.dwt`  
-      ナーカルナビゲーションなど、コンテンツページに共通する要素を一元管理します。
-
 ## 構文チェック
 
 htdocs以下のすべてのhtmlファイルを対象に、構文チェックを実行します。
 
 構文チェックは、HTML5対応のサービス「[validator.nu](http://validator.nu/)」と同等です。
 
-```Bash
+```Shell
 $ grunt htmllint
 ```
 > https://www.npmjs.org/package/grunt-html ( https://validator.github.io/ )
+
+## テンプレート管理による共通部分の一括更新
+
+Google Analyticsの計測タグや、ヘッダーやフッターといった共通デザイン要素などを、一括更新します。
+
+```Shell
+$ grunt htmlcommenttemplate
+```
+> https://www.npmjs.org/package/htmlcommenttemplate
+
+### 汎用テンプレート
+
+* `analytics.html`  
+  Google Analyticsの計測タグなど、ページデザインに関わらない要素を一元管理します。
+
+  * `base.html`  
+    ヘッダーやフッター、グローバルナビゲーションなど、サイトデザインの共通要素を一元管理します。
+
+    * `contents_page.html`  
+      ナーカルナビゲーションなど、コンテンツページに共通する要素を一元管理します。
 
 ## &lt;title&gt;, description, keyword, OGPの一括更新（オプション）
 
@@ -36,7 +45,7 @@ $ grunt htmllint
    * &lt;meta property="og:image" content=""&gt;
  * &lt;link rel="canonical" href=""&gt;
 
-```Bash
+```Shell
 $ grunt meta_excel
 
 # special function!
@@ -52,6 +61,6 @@ $ grunt meta_excel::generate
  * トピックパス（パン屑ナビゲーション）
  * ローカルナビゲーション
 
-```Bash
+```Shell
 $ grunt update_nav_excel
 ```

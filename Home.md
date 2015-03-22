@@ -2,8 +2,8 @@
 
 ## HTML
 
-* DreamWeaverテンプレート
 * 構文チェック
+* テンプレート管理による共通部分の一括更新
 * &lt;title&gt;, description, keyword, OGPの一括更新（オプション）
 * ナビゲーションの一括更新（オプション）
 

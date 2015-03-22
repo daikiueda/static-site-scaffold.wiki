@@ -7,46 +7,47 @@
   * gitプロトコルでの通信に対応している必要があります。  
     ポートがふさがれている場合は、以下のようなgitの設定ファイル「```.gitconfig```」を  
     ユーザーホームディレクトリに設置することで、対応可能です。
-    
+
     ```
     [url "https://"]
       insteadOf = git://
     ```
 
-* __Ruby v2.x__ （[Windowsのみ](http://rubyinstaller.org/downloads/)）
-  * __Compass__
-      
-    ```Bash
-    $ (sudo) gem install compass
-    ```
-
-* __[node.js](http://nodejs.org/)__  
+* __[Node.js](http://nodejs.org/)__  
   ※Macユーザーの方には[nodebrew](https://github.com/hokaccha/nodebrew)がオススメです。
   * __grunt-cli__
-    
-    ```Bash
+
+    ```Shell
     $ (sudo) npm install grunt-cli -g
     ```
   * __bower__
-    
-    ```Bash
+
+    ```Shell
     $ (sudo) npm install bower -g
     ```
 
-* __Java runtime__
-  * OS X 10.10 Yosemiteには__[Java for OS X 2014-001](http://support.apple.com/kb/DL1572)__が適用できる。（Appleが提供しているJava6仕様のJVM）
- 
+* __Ruby v2.x__ （[Windowsのみ](http://rubyinstaller.org/downloads/)）
+  * __Compass__
+
+    ```Shell
+    $ (sudo) gem install compass
+    ```
+
+* __Java runtime__  
+  [Java 8（またはJava 7）の実行環境](http://www.oracle.com/technetwork/java/javase/downloads/index.html)が必要です。
+
 ### Windowsの場合、さらに以下が必要です。
 
 * __[Python v2.7.x](https://www.python.org/download/)__
-* __[Microsoft Visual Studio Express 2013](http://www.microsoft.com/ja-jp/download/details.aspx?id=43733)__ （または同等のコンパイル環境）
+* __[Microsoft Visual Studio Express 2013](http://go.microsoft.com/?linkid=9816758)__  
+（または同等のC++コンパイル環境）
 
 > https://github.com/TooTallNate/node-gyp#installation
 
 ## 環境構築
 
-```Bash
+```Shell
 $ git clone https://github.com/daikiueda/static-site-scaffold.git
-$ cd static-site-scaffold/assets/
+$ cd static-site-scaffold/manager/
 $ npm install
 ```
