@@ -21,6 +21,7 @@ $ grunt htmlcommenttemplate
 > https://www.npmjs.org/package/htmlcommenttemplate
 
 ### 汎用テンプレート
+初期構成として、以下のテンプレートを提供します。
 
 * `analytics.html`  
   Google Analyticsの計測タグなど、ページデザインに関わらない要素を一元管理します。
